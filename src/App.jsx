@@ -3,6 +3,9 @@ import { useEffect, useState } from 'react'
 import { Routes, Route, NavLink, Link } from 'react-router-dom'
 import './App.css'
 
+const profileImage = `${import.meta.env.BASE_URL}profile.webp.png`
+const bannerImage = `${import.meta.env.BASE_URL}banner.webp.jpg`
+
 function Navbar() {
   return (
     <nav className="navbar">
@@ -25,13 +28,16 @@ function Navbar() {
 function Home() {
   return (
     <main className="home-hero hero-with-banner">
-      <div className="hero-banner-bg"></div>
+      <div
+        className="hero-banner-bg"
+        style={{ backgroundImage: `url("${bannerImage}")` }}
+      ></div>
       <div className="hero-banner-overlay"></div>
 
       <div className="hero-content">
         <div className="hero-profile">
           <img
-            src="/profile.webp.png"
+            src={profileImage}
             alt="Ibrahim Sulaimon"
             className="hero-profile-image"
           />
@@ -176,7 +182,7 @@ function About() {
 
           <div className="profile-card">
             <div className="profile-portrait">
-              <img src="/profile.webp.png" alt="Ibrahim Sulaimon" />
+              <img src={profileImage} alt="Ibrahim Sulaimon" />
             </div>
             <div className="profile-portrait-caption">
               <h3>IBRAHIM SULAIMON</h3>

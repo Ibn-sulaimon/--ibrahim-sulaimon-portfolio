@@ -1400,7 +1400,6 @@ a {
   position: absolute;
   inset: -20px;
   z-index: -2;
-  background-image: url('/banner.webp.jpg');
   background-size: cover;
   background-position: center 35%;
   filter: blur(7px);
