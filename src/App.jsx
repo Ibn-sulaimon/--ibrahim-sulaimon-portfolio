@@ -175,10 +175,13 @@ function About() {
           <div className="profile-glow"></div>
 
           <div className="profile-card">
-            <div className="profile-icon">IS</div>
-
-            <h3>IBRAHIM SULAIMON</h3>
-            <p className="profile-role">FULL STACK WEB DEVELOPER</p>
+            <div className="profile-portrait">
+              <img src="/profile.webp.png" alt="Ibrahim Sulaimon" />
+            </div>
+            <div className="profile-portrait-caption">
+              <h3>IBRAHIM SULAIMON</h3>
+              <p className="profile-role">FULL STACK WEB DEVELOPER</p>
+            </div>
 
             <div className="profile-divider"></div>
 
